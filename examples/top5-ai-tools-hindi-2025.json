@@ -1,0 +1,126 @@
+{
+  "id": "top5-ai-hindi-2025",
+  "title": "Top 5 AI Tools Jo Tumhari Life Badal Denge 2025 Mein",
+  "createdAt": "2025-01-01T00:00:00.000Z",
+  "totalDuration": 78,
+  "keywords": ["artificial intelligence", "productivity", "ChatGPT", "coding AI", "2025"],
+  "slides": [
+    {
+      "id": "s-intro",
+      "type": "intro",
+      "order": 0,
+      "duration": 8,
+      "content": {
+        "title": "Top 5 AI Tools",
+        "subtitle": "Jo tumhari life badal denge — 2025 mein",
+        "accentColor": "#7C3AED"
+      },
+      "animations": { "in": "fadeSlideUp", "out": "fadeOut" },
+      "soundFX": { "onEnter": "whoosh", "onTitle": "pop" },
+      "narration": "Namaste! Aaj hum baat karenge paanch aisi AI tools ki jo tumhari productivity, creativity aur daily life ko 2025 mein next level le ja sakti hain. Chalo shuru karte hain!"
+    },
+    {
+      "id": "s-1",
+      "type": "tool",
+      "order": 1,
+      "duration": 14,
+      "content": {
+        "title": "ChatGPT",
+        "toolName": "ChatGPT",
+        "category": "Writing & Ideas",
+        "desc1": "Emails, scripts, code explain — sab kuch natural language mein.",
+        "desc2": "Daily planning aur learning ke liye best assistant.",
+        "icon": "C",
+        "accentColor": "#10B981"
+      },
+      "animations": { "in": "slideFromLeft", "out": "fadeOut" },
+      "soundFX": { "onEnter": "swipe", "onTitle": "ding" },
+      "narration": "Number one — ChatGPT. Yeh tumhari writing, coding doubts, aur ideas ko turant clear karne mein madad karti hai. Isse tum meeting notes, social posts, ya koi bhi complex topic samajh sakte ho — bina ghanton Google kiye."
+    },
+    {
+      "id": "s-2",
+      "type": "tool",
+      "order": 2,
+      "duration": 14,
+      "content": {
+        "title": "Cursor / Copilot",
+        "toolName": "Cursor AI",
+        "category": "Code",
+        "desc1": "IDE ke andar hi AI pair programmer.",
+        "desc2": "Bugs fix, refactor, tests — tez development.",
+        "icon": "K",
+        "accentColor": "#3B82F6"
+      },
+      "animations": { "in": "slideFromRight", "out": "fadeOut" },
+      "soundFX": { "onEnter": "pop", "onTitle": "null" },
+      "narration": "Number two — Cursor jaisi AI coding tools. Agar tum developer ho ya seekh rahe ho, yeh tumhare code ke saath real time suggest karti hain. Debug, documentation, naye features — sab fast ho jata hai."
+    },
+    {
+      "id": "s-3",
+      "type": "tool",
+      "order": 3,
+      "duration": 14,
+      "content": {
+        "title": "Midjourney / Canva AI",
+        "toolName": "Visual AI",
+        "category": "Design",
+        "desc1": "Thumbnails, banners, social creatives in minutes.",
+        "desc2": "YouTube aur Instagram ke liye game changer.",
+        "icon": "M",
+        "accentColor": "#EC4899"
+      },
+      "animations": { "in": "zoomIn", "out": "zoomOut" },
+      "soundFX": { "onEnter": "whoosh", "onTitle": "pop" },
+      "narration": "Number three — visual AI jaise Midjourney ya Canva ke AI features. Bina designer ke professional jaisi images aur thumbnails bana sakte ho. Creators ke liye yeh 2025 mein must-have hai."
+    },
+    {
+      "id": "s-4",
+      "type": "tool",
+      "order": 4,
+      "duration": 14,
+      "content": {
+        "title": "Perplexity / Search AI",
+        "toolName": "Perplexity",
+        "category": "Research",
+        "desc1": "Sources ke saath direct answers.",
+        "desc2": "Fake news kam, fact-check zyada aasaan.",
+        "icon": "P",
+        "accentColor": "#F59E0B"
+      },
+      "animations": { "in": "slideFromLeft", "out": "fadeOut" },
+      "soundFX": { "onEnter": "swipe", "onTitle": "ding" },
+      "narration": "Number four — AI search jaise Perplexity. Yeh sirf links nahi deta, summarized answer deta hai sources ke saath. Research, news, ya tech trends — sab pe tez pakad ban jati hai."
+    },
+    {
+      "id": "s-5",
+      "type": "tool",
+      "order": 5,
+      "duration": 14,
+      "content": {
+        "title": "Notion AI / Automation",
+        "toolName": "Notion + Zapier",
+        "category": "Workflow",
+        "desc1": "Notes, tasks, databases — sab ek jagah.",
+        "desc2": "AI se summarize + automation se time bachao.",
+        "icon": "N",
+        "accentColor": "#6366F1"
+      },
+      "animations": { "in": "fadeIn", "out": "slideToLeft" },
+      "soundFX": { "onEnter": "pop", "onTitle": "null" },
+      "narration": "Number five — Notion AI aur automation tools jaise Zapier. Apna second brain banao: meeting notes auto-organize, tasks track karo, aur boring repeat kaam AI se connect karo. Yahi scalability ka secret hai."
+    },
+    {
+      "id": "s-outro",
+      "type": "outro",
+      "order": 6,
+      "duration": 10,
+      "content": {
+        "title": "Kaunsi tool pehle try karoge? Comment mein likho!",
+        "accentColor": "#7C3AED"
+      },
+      "animations": { "in": "fadeSlideUp", "out": "fadeOut" },
+      "soundFX": { "onEnter": "ding", "onTitle": "pop" },
+      "narration": "Yeh thi paanch AI tools jo tumhari life aur kaam dono ko 2025 mein upgrade kar sakti hain. Agar video helpful lagi ho to like aur subscribe zaroor karna. Milte hain next video mein!"
+    }
+  ]
+}
